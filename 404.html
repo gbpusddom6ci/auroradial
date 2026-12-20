@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Aurora Dial</title>
+<meta name="description" content="This page does not exist. Aurora Dial is Uranian astrology for Mac: the Hamburg School's 90° dial, midpoints and planetary pictures.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<style>
+body{margin:0;background:#111215;color:#ece8df;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:640px;margin:0 auto;padding:72px 22px}h1{font-family:"New York",ui-serif,Georgia,serif;font-weight:600;font-size:2rem;margin:0 0 12px}
+a{color:#dbad6b;text-underline-offset:3px}p{margin:0 0 14px}.muted{color:#a19d94}
+</style>
+</head>
+<body>
+<main>
+<h1>Page not found</h1>
+<p class="muted" lang="tr">Sayfa bulunamadı · <span lang="de">Seite nicht gefunden</span> · <span lang="es">Página no encontrada</span> · <span lang="fr">Page introuvable</span></p>
+<p><a class="home" data-path="" href="index.html" hreflang="en" lang="en">English</a> · <a class="home" data-path="tr/" href="tr/" hreflang="tr" lang="tr">Türkçe</a> · <a class="home" data-path="de/" href="de/" hreflang="de" lang="de">Deutsch</a> · <a class="home" data-path="es/" href="es/" hreflang="es" lang="es">Español</a> · <a class="home" data-path="fr/" href="fr/" hreflang="fr" lang="fr">Français</a></p>
+<p><a href="https://apps.apple.com/app/apple-store/id6840237212?pt=128665136&amp;ct=website&amp;mt=8">Aurora Dial on the Mac App Store</a></p>
+</main>
+<script>
+/* Point the home links at the site root, whether served from a domain root or a project sub-path. */
+(function () {
+  var host = location.hostname, root = "/";
+  if (host === "auroradial.github.io") root = "/";
+  else if (/\.github\.io$/.test(host)) root = "/" + location.pathname.split("/")[1] + "/";
+  var links = document.querySelectorAll("a.home");
+  for (var i = 0; i < links.length; i++) links[i].href = root + links[i].getAttribute("data-path");
+})();
+</script>
+</body>
+</html>
