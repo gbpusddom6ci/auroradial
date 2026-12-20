@@ -6,3 +6,4 @@ h1{margin:0;font-size:2rem}h2{margin-top:2.2em;font-size:1.3rem}
 .sub{color:var(--muted);margin:2px 0 0}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin:18px 0}
 a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}nav{display:flex;gap:18px;margin:6px 0 26px;font-size:.95rem;padding-bottom:14px;border-bottom:1px solid var(--line)}
 footer{color:var(--muted);font-size:.85rem;margin-top:48px}ul{padding-left:1.2em}li{margin:.3em 0}b{color:#f4efe4}
+.hero{margin:0 0 22px}.hero p{margin:0 0 16px}.badge{display:inline-block}.badge img{height:48px;width:auto;display:block}
