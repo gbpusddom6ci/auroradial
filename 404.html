@@ -24,7 +24,7 @@ a{color:#dbad6b;text-underline-offset:3px}p{margin:0 0 14px}.muted{color:#a19d94
 /* Point the home links at the site root, whether served from a domain root or a project sub-path. */
 (function () {
   var host = location.hostname, root = "/";
-  if (host === "auroradial.github.io") root = "/";
+  if (host === "auroradial.app") root = "/";
   else if (/\.github\.io$/.test(host)) root = "/" + location.pathname.split("/")[1] + "/";
   var links = document.querySelectorAll("a.home");
   for (var i = 0; i < links.length; i++) links[i].href = root + links[i].getAttribute("data-path");
