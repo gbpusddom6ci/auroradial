@@ -1,0 +1,18 @@
+/* Aurora Dial guides: a reading column on top of style.css (same variables). */
+.guide{max-width:720px;margin:0 auto;padding:24px 0 8px;color:var(--soft);line-height:1.65}
+.guide h1,.guide h2,.guide h3{color:var(--fg);text-wrap:balance}
+.guide h1{font-size:clamp(2rem,6vw,2.9rem);margin:.4em 0 .6em}
+.guide h2{font-size:clamp(1.5rem,4.4vw,1.9rem);margin:2em 0 .6em}
+.guide h3{font-size:1.12rem;margin:1.6em 0 .3em}
+.guide strong{color:var(--fg)}
+.guide .crumb,.guide figcaption{color:var(--muted);font-size:.92rem}
+.guide figure{margin:28px 0}
+.guide figure img{display:block;width:100%;height:auto;border:0;border-radius:0;background:none}
+.guide .table{overflow-x:auto;margin:20px 0}
+.guide table{border-collapse:collapse;width:100%;font-size:1rem;font-variant-numeric:tabular-nums}
+.guide th,.guide td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);min-width:64px}
+.guide th:nth-child(4),.guide td:nth-child(4){min-width:190px}
+.guide th{color:var(--fg);font-weight:600}
+.guide details{margin:16px 0}
+.guide summary{color:var(--fg)}
+.guide .more{border-top:1px solid var(--line);margin-top:56px}

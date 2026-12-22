@@ -200,4 +200,32 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://auroradial.app/fr/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auroradial.app/privacy.html"/>
   </url>
+  <url>
+    <loc>https://auroradial.app/guides/90-degree-dial.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auroradial.app/guides/90-degree-dial.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auroradial.app/tr/rehber/90-derece-kadran.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://auroradial.app/guides/90-degree-dial.html"/>
+  </url>
+  <url>
+    <loc>https://auroradial.app/tr/rehber/90-derece-kadran.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auroradial.app/guides/90-degree-dial.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auroradial.app/tr/rehber/90-derece-kadran.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://auroradial.app/guides/90-degree-dial.html"/>
+  </url>
+  <url>
+    <loc>https://auroradial.app/guides/midpoints-planetary-pictures.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auroradial.app/guides/midpoints-planetary-pictures.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auroradial.app/tr/rehber/orta-nokta-gezegen-resmi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://auroradial.app/guides/midpoints-planetary-pictures.html"/>
+  </url>
+  <url>
+    <loc>https://auroradial.app/tr/rehber/orta-nokta-gezegen-resmi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auroradial.app/guides/midpoints-planetary-pictures.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auroradial.app/tr/rehber/orta-nokta-gezegen-resmi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://auroradial.app/guides/midpoints-planetary-pictures.html"/>
+  </url>
 </urlset>
